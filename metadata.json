@@ -1,0 +1,6 @@
+{
+  "name": "Mta Travels",
+  "description": "Premium rental van transportation business in the USA, offering luxury local and long-distance travel, and specialized airport transfers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
